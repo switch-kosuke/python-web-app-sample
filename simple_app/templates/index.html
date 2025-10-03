@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡単メモアプリ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 簡単メモアプリ</h1>
+        
+        <div class="memo-form">
+            <textarea id="memoText" placeholder="メモを入力してください..."></textarea>
+            <div class="color-picker">
+                <label>色を選択:</label>
+                <input type="color" id="memoColor" value="#ffeb3b">
+            </div>
+            <button id="addMemo">メモを追加</button>
+        </div>
+        
+        <div id="memosContainer" class="memos-container">
+            <!-- メモがここに表示されます -->
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
